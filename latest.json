@@ -1,8 +1,0 @@
-{
- "version": "1.3.1",
- "url": "https://github.com/mohamed2422001/itqan-scan-releases/releases/latest/download/ITQAN-SCAN.exe",
- "sha256": "941b7ecbd15d830363e682503279a5a47ebb5244baaed4d110d0eab6bc378f0e",
- "sig": "f8YJteK3ogf3QROSpbg9IpluinHe4GjuCAPxWtnmNvJLq8/8NohN0xrA1ulMaYpFMnzBpf1lyH2Uof6L65khDQ==",
- "notes_ar": "إمكانية تغيير مجلد النسخ الاحتياطي إلى أي قرص أو بارتيشن",
- "notes_en": "Choose any drive or partition for automatic backups"
-}
